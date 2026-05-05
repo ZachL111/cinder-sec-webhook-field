@@ -1,0 +1,10 @@
+{
+  "name": "zachl111/cinder-sec-webhook-field",
+  "description": "Implement a PHP security tooling project for webhook storage recovery, using log and snapshot fixtures and replay consistency checks.",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Portfolio\\": "src/"
+    }
+  }
+}
