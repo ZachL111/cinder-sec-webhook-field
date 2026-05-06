@@ -1,0 +1,7 @@
+name,demand,capacity,latency,risk,weight,score,decision,reason
+baseline,61,88,17,15,9,129,review,security tooling baseline scenario exercises the review path for bounded failure handling
+pressure,85,69,26,19,11,121,review,security tooling pressure scenario exercises the review path for bounded failure handling
+surge,101,96,19,14,13,236,accept,security tooling surge scenario keeps the local fixture within the modeled acceptance band
+degraded,71,58,33,27,5,-9,review,security tooling degraded scenario exercises the review path for bounded failure handling
+recovery,89,107,19,11,12,233,accept,security tooling recovery scenario keeps the local fixture within the modeled acceptance band
+boundary,77,86,24,14,10,148,review,security tooling boundary scenario exercises the review path for bounded failure handling
