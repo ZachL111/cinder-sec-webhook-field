@@ -1,0 +1,73 @@
+{
+  "repo": "cinder-sec-webhook-field",
+  "language": "PHP",
+  "category": "Security tooling",
+  "goal": "Implement a PHP security tooling project for webhook storage recovery, using log and snapshot fixtures and replay consistency checks.",
+  "review_model": {
+    "terms": [
+      "trust boundary",
+      "claim drift",
+      "replay exposure",
+      "policy width"
+    ],
+    "lanes": [
+      "ship",
+      "watch",
+      "hold"
+    ],
+    "score": "signal * 2 + slack + confidence - drag * 3",
+    "purpose": "surface the domain-specific cases that need the most careful review"
+  },
+  "cases": [
+    {
+      "name": "baseline",
+      "focus": "trust boundary",
+      "signal": 49,
+      "slack": 24,
+      "drag": 10,
+      "confidence": 46,
+      "score": 138,
+      "lane": "watch"
+    },
+    {
+      "name": "stress",
+      "focus": "claim drift",
+      "signal": 64,
+      "slack": 35,
+      "drag": 10,
+      "confidence": 70,
+      "score": 203,
+      "lane": "ship"
+    },
+    {
+      "name": "edge",
+      "focus": "replay exposure",
+      "signal": 53,
+      "slack": 23,
+      "drag": 14,
+      "confidence": 51,
+      "score": 138,
+      "lane": "watch"
+    },
+    {
+      "name": "recovery",
+      "focus": "policy width",
+      "signal": 75,
+      "slack": 39,
+      "drag": 12,
+      "confidence": 84,
+      "score": 237,
+      "lane": "ship"
+    },
+    {
+      "name": "stale",
+      "focus": "trust boundary",
+      "signal": 55,
+      "slack": 47,
+      "drag": 16,
+      "confidence": 54,
+      "score": 163,
+      "lane": "ship"
+    }
+  ]
+}
